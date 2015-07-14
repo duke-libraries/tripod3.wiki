@@ -1,4 +1,4 @@
-This can be very useful. From the dul-hydra directory:    
+This can be very useful. From inside the dul-hydra directory:    
 
     $ rails c
     > col = Collection.find("changeme:NNN")
